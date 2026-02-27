@@ -45,7 +45,7 @@ Open a terminal and execute the following commands, replacing \texttt{<IP>} with
 \begin{verbatim}
     1) sudo ip address add <IP>/16 dev eth0 broadcast +
     2) sudo ip link set dev eth0 up
-    3) sudo ip route add default via 10.11.0.0
+    3) sudo ip route add default via 10.11.0.1
 \end{verbatim}
 
 \vspace{0.5em}
@@ -81,7 +81,7 @@ O & 10.11.50.115 & 10.11.50.215 \\ \bottomrule
 \section{Procedure}
 \begin{enumerate}
     \item Open your terminal and clone the lab repository: \\
-    \texttt{git clone https://github.com/imiziuk/catnet-act0}
+    \texttt{git clone https://github.com/CatNetChico/activity-0.git}
     \item Navigate into the downloaded directory: \texttt{cd catnet-act0}
     \item \textbf{Start the Server (If testing locally):} Open a terminal instance and start the sink bottleneck. \\
     \textit{C:} \texttt{gcc server.c -o server \&\& ./server}
